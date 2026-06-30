@@ -1,8 +1,8 @@
-# Sample GitLab Project
+# FHIR IG QA Analyzer
 
-This sample project shows how a project in GitLab looks for demonstration purposes. It contains issues, merge requests and Markdown files in many branches,
-named and filled with lorem ipsum.
+A service which points to a given github branch, retrieves the most recent QA report from that IG and analyzes the output to:
+- categorize the issues by FHIR artifact type (StructureDefinition, Example), severity, affected resource type, related project file.
+- groups the errors by common patterns
+- identifies which errors were suppressed and why
+- (future iteration): leverages LLM to recommend how to resolve the error.
 
-You can look around to get an idea how to structure your project and, when done, you can safely delete this project.
-
-[Learn more about creating GitLab projects.](https://docs.gitlab.com/ee/gitlab-basics/create-project.html)
