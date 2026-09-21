@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450" role="img" aria-labelledby="title">
+<title id="title">Independent result dimensions</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#365267"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="290" y="10" width="420" height="80" rx="10" fill="#EAF1F5" stroke="#7290A3" stroke-width="2"/>
+<text x="500.0" y="44.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">Captured evidence + run manifest</text>
+<text x="500.0" y="72.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Inputs and versions remain explicit</text>
+<rect x="10" y="185" width="305" height="120" rx="10" fill="#EAF1F5" stroke="#7290A3" stroke-width="2"/>
+<text x="162.5" y="225.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">FHIR conformance</text>
+<text x="162.5" y="253.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Pass / fail / indeterminate</text>
+<text x="162.5" y="281.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Keep severity counts</text>
+<rect x="347" y="185" width="305" height="120" rx="10" fill="#EAF1F5" stroke="#7290A3" stroke-width="2"/>
+<text x="499.5" y="225.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">Execution coverage</text>
+<text x="499.5" y="253.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Complete / incomplete</text>
+<text x="499.5" y="281.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Failed / not run</text>
+<rect x="685" y="185" width="305" height="120" rx="10" fill="#EAF1F5" stroke="#7290A3" stroke-width="2"/>
+<text x="837.5" y="225.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">Measure data readiness</text>
+<text x="837.5" y="253.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Ready / not ready</text>
+<text x="837.5" y="281.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Indeterminate / not evaluated</text>
+<rect x="250" y="365" width="500" height="70" rx="10" fill="#F5F0E5" stroke="#7290A3" stroke-width="2"/>
+<text x="500.0" y="394.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">Measure calculation is a separate result</text>
+<text x="500.0" y="422.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Not evaluated in the initial demonstration</text>
+<path d="M 500 90 L 500 135 L 162 135 L 162 185" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 500 90 L 500 135 L 500 135 L 500 185" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 500 90 L 500 135 L 838 135 L 838 185" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>

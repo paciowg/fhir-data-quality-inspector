@@ -1,0 +1,8 @@
+{
+  "name": "fhir-inspector-ui-harness",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test model.test.js"
+  }
+}

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram name="Inspection workflow and failure handling" id="workflow">
+    <mxGraphModel dx="1000" dy="690" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1000" pageHeight="690">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="select" value="1  Select latest candidate&#10;Scope, cutoff, receipt or proxy" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="25" y="20" width="565" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="capture" value="2  Capture document and index&#10;Version, attachment, exact bytes" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="25" y="150" width="565" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="resolve" value="3  Resolve graph and attribution&#10;Patient, providers, sender evidence" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="25" y="280" width="565" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="validate" value="4  Validate and evaluate&#10;Profiles, terminology, readiness" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="25" y="410" width="565" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="publish" value="5  Publish immutable report&#10;Findings, coverage, manifest" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="25" y="540" width="565" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="stop" value="Selection or retrieval&#10;cannot complete&#10;Report explicit failure" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F8EBE5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="690" y="100" width="285" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="partial" value="A check cannot finish&#10;Keep known findings&#10;Mark missing coverage" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F8EBE5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="690" y="350" width="285" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="step1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=0.49911504424778763;exitY=1.0;exitPerimeter=0;entryX=0.49911504424778763;entryY=0.0;entryPerimeter=0;" edge="1" parent="1" source="select" target="capture">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=0.49911504424778763;exitY=1.0;exitPerimeter=0;entryX=0.49911504424778763;entryY=0.0;entryPerimeter=0;" edge="1" parent="1" source="capture" target="resolve">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=0.49911504424778763;exitY=1.0;exitPerimeter=0;entryX=0.49911504424778763;entryY=0.0;entryPerimeter=0;" edge="1" parent="1" source="resolve" target="validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=0.49911504424778763;exitY=1.0;exitPerimeter=0;entryX=0.49911504424778763;entryY=0.0;entryPerimeter=0;" edge="1" parent="1" source="validate" target="publish">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="selectfail" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.22727272727272727;entryPerimeter=0;" edge="1" parent="1" source="select" target="stop">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="635" y="65" />
+              <mxPoint x="635" y="125" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="capturefail" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.8636363636363636;entryPerimeter=0;" edge="1" parent="1" source="capture" target="stop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="partialresult" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="validate" target="partial">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="635" y="455" />
+              <mxPoint x="635" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="partialreport" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=0.49122807017543857;exitY=1.0;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="partial" target="publish">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="585" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

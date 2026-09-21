@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690" role="img" aria-labelledby="title">
+<title id="title">Inspection workflow and failure handling</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#365267"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="25" y="20" width="565" height="90" rx="10" fill="#EAF1F5" stroke="#7290A3" stroke-width="2"/>
+<text x="307.5" y="59.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">1  Select latest candidate</text>
+<text x="307.5" y="87.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Scope, cutoff, receipt or proxy</text>
+<rect x="25" y="150" width="565" height="90" rx="10" fill="#EAF1F5" stroke="#7290A3" stroke-width="2"/>
+<text x="307.5" y="189.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">2  Capture document and index</text>
+<text x="307.5" y="217.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Version, attachment, exact bytes</text>
+<rect x="25" y="280" width="565" height="90" rx="10" fill="#EAF1F5" stroke="#7290A3" stroke-width="2"/>
+<text x="307.5" y="319.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">3  Resolve graph and attribution</text>
+<text x="307.5" y="347.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Patient, providers, sender evidence</text>
+<rect x="25" y="410" width="565" height="90" rx="10" fill="#EAF1F5" stroke="#7290A3" stroke-width="2"/>
+<text x="307.5" y="449.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">4  Validate and evaluate</text>
+<text x="307.5" y="477.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Profiles, terminology, readiness</text>
+<rect x="25" y="540" width="565" height="90" rx="10" fill="#EAF1F5" stroke="#7290A3" stroke-width="2"/>
+<text x="307.5" y="579.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">5  Publish immutable report</text>
+<text x="307.5" y="607.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Findings, coverage, manifest</text>
+<rect x="690" y="100" width="285" height="110" rx="10" fill="#F8EBE5" stroke="#7290A3" stroke-width="2"/>
+<text x="832.5" y="135.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">Selection or retrieval</text>
+<text x="832.5" y="163.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">cannot complete</text>
+<text x="832.5" y="191.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Report explicit failure</text>
+<rect x="690" y="350" width="285" height="110" rx="10" fill="#F8EBE5" stroke="#7290A3" stroke-width="2"/>
+<text x="832.5" y="385.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="600" fill="#182F40">A check cannot finish</text>
+<text x="832.5" y="413.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Keep known findings</text>
+<text x="832.5" y="441.0" text-anchor="middle" font-family="Calibri, sans-serif" font-size="22" font-weight="400" fill="#182F40">Mark missing coverage</text>
+<path d="M 307 110 L 307 150" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 307 240 L 307 280" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 307 370 L 307 410" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 307 500 L 307 540" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 590 65 L 635 65 L 635 125 L 690 125" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 590 195 L 690 195" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 590 455 L 635 455 L 635 405 L 690 405" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 830 460 L 830 585 L 590 585" fill="none" stroke="#365267" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
