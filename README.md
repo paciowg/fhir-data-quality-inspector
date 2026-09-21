@@ -1,8 +1,6 @@
-# FHIR IG QA Analyzer
+# FHIR Data Quality Inspector
 
-A service which points to a given github branch, retrieves the most recent QA report from that IG and analyzes the output to:
-- categorize the issues by FHIR artifact type (StructureDefinition, Example), severity, affected resource type, related project file.
-- groups the errors by common patterns
-- identifies which errors were suppressed and why
-- (future iteration): leverages LLM to recommend how to resolve the error.
+A standalone application which analyzes FHIR data in context of one or more IGs needed to support a given goal or quality measure.|
+
+The initial scope will test the PACIO Transitions of Care (TOC) FHIR IG in support of a developing CMS I-CARE quality measure with subsequent use cases that apply to other CMS quality measures.
 
