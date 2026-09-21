@@ -1,0 +1,3 @@
+# Local browser automation sessions and transient download checks.
+.playwright-cli/
+output/playwright/exported-report.json
