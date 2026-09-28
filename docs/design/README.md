@@ -2,6 +2,8 @@
 
 Design version 0.1, prepared September 21, 2026.
 
+**Implementation update 0.2:** the [connected prototype supplement](implementation-status.md) supersedes the original published-package choice with the user-requested CI snapshot and documents real FHIR, Java-validator, and terminology behavior. The [Word supplement](implementation-status.docx) contains the same implementation notes. The original 0.1 proposal remains below as a dated architecture reference.
+
 Start with the [Markdown guide](fhir-data-quality-inspector-guide.md) or the [Microsoft Word guide](fhir-data-quality-inspector-guide.docx). The Word version renders to 18 Letter-size pages. Both contain the same design, technical contracts, CQL comparison, implementation sequence, demonstration runbook, acceptance matrix, and source references.
 
 This delivery is a design package with a small executable reporting example. It is not a deployed Inspector or an implementation of the developing I-CARE measure. Official I-CARE mapping requires an authoritative specification and steward-reviewed expected cases.
@@ -41,7 +43,9 @@ python3 docs/design/tools/build_artifacts.py
 
 This command overwrites generated SVG, draw.io, and Word files. Preserve any manual draw.io changes first, or update the diagram definitions in the script. Prose changes belong in the Markdown source. Re-render the Word file and review all pages after regeneration; pagination may change with fonts or renderer versions.
 
-## Verification record
+## Original design verification record
+
+These checks describe the original 0.1 delivery. The connected prototype has a separate [implementation verification record](verification-record.json) with live runs, terminology checks, and browser verification.
 
 - All 12 reporting-core tests passed, including malformed outcomes, incomplete/failed coverage, known errors with incomplete coverage, readiness unknowns, and deterministic replay.
 - The reference example executed and produced the expected synthetic JSON report.

@@ -216,12 +216,12 @@ def inline(paragraph, text):
             paragraph.add_run(part)
 
 
-def add_table(doc, rows):
+def add_table(doc, rows, column_widths=None):
     count = len(rows[0])
     table = doc.add_table(rows=1, cols=count)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
     table.autofit = False
-    widths = [2.05, 4.85] if count == 2 else [1.65, 2.80, 2.45]
+    widths = column_widths or ([2.05, 4.85] if count == 2 else [1.65, 2.80, 2.45])
     for column, width in zip(table.columns, widths):
         column.width = Inches(width)
     for index, row in enumerate(rows):
@@ -262,7 +262,7 @@ def add_table(doc, rows):
     doc.add_paragraph().paragraph_format.space_after = Pt(3)
 
 
-def build_word(image_dir):
+def build_word(image_dir, source=None, output=None, supplement=False):
     doc = Document()
     # Remove inherited template decorations, including Word's default title rule.
     for element in list(doc.styles.element.iter(qn("w:pBdr"))):
@@ -291,18 +291,18 @@ def build_word(image_dir):
     code_style.paragraph_format.line_spacing = 1.0
     code_style.paragraph_format.left_indent = Inches(.08)
     header = section.header.paragraphs[0]
-    header.text = "FHIR DATA QUALITY INSPECTOR  |  DESIGN AND IMPLEMENTATION GUIDE"
+    header.text = "FHIR DATA QUALITY INSPECTOR  |  " + ("INITIAL PROTOTYPE" if supplement else "DESIGN AND IMPLEMENTATION GUIDE")
     header.style = doc.styles["Normal"]
     for run in header.runs:
         run.font.size = Pt(8)
         run.font.color.rgb = RGBColor(0, 0, 0)
     footer = section.footer.paragraphs[0]
     footer.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    footer.add_run("Proposed design 0.1  |  ").font.size = Pt(8)
+    footer.add_run("Implementation 0.2  |  " if supplement else "Proposed design 0.1  |  ").font.size = Pt(8)
     field = OxmlElement("w:fldSimple")
     field.set(qn("w:instr"), "PAGE")
     footer._p.append(field)
-    lines = (ROOT / "fhir-data-quality-inspector-guide.md").read_text().splitlines()
+    lines = (source or ROOT / "fhir-data-quality-inspector-guide.md").read_text().splitlines()
     i = 0
     while i < len(lines):
         line = lines[i]
@@ -315,7 +315,7 @@ def build_word(image_dir):
             heading = line[3:]
             if re.match(r"\d+ ", heading):
                 p = doc.add_paragraph(heading, "Heading 1")
-                p.paragraph_format.page_break_before = heading.startswith(("1 ", "17 "))
+                p.paragraph_format.page_break_before = not supplement and heading.startswith(("1 ", "17 "))
                 p.paragraph_format.space_before = Pt(18)
             else:
                 doc.add_paragraph(heading, "Subtitle")
@@ -343,7 +343,7 @@ def build_word(image_dir):
                 if not all(re.fullmatch(r":?-+:?", cell) for cell in cells):
                     rows.append(cells)
                 i += 1
-            add_table(doc, rows)
+            add_table(doc, rows, [3.6, 3.3] if supplement and len(rows[0]) == 2 else None)
             continue
         elif line.startswith("- "):
             inline(doc.add_paragraph(style="List Bullet"), line[2:])
@@ -374,7 +374,7 @@ def build_word(image_dir):
     doc.core_properties.title = "FHIR Data Quality Inspector"
     doc.core_properties.subject = "Proof of concept design and implementation guide for CMS iQIES"
     doc.core_properties.author = "FHIR Data Quality Inspector project"
-    doc.save(ROOT / "fhir-data-quality-inspector-guide.docx")
+    doc.save(output or ROOT / "fhir-data-quality-inspector-guide.docx")
 
 
 def main():

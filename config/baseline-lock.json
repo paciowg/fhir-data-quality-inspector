@@ -1,0 +1,758 @@
+{
+  "capturedAt": "2026-09-21T23:47:09.826926Z",
+  "ciUrl": "https://build.fhir.org/ig/HL7/fhir-transitions-of-care-ig/package.tgz",
+  "dependencyOverrides": [
+    {
+      "dependency": "hl7.fhir.r4.core",
+      "fromPackage": "hl7.fhir.us.odh#1.0.0",
+      "reason": "Use the configured R4 technical correction core",
+      "requested": "4.0.0",
+      "selected": "4.0.1"
+    },
+    {
+      "dependency": "hl7.fhir.r4.core",
+      "fromPackage": "hl7.fhir.uv.subscriptions-backport.r4#1.1.0",
+      "reason": "Use the configured R4 technical correction core",
+      "requested": "4.0.0",
+      "selected": "4.0.1"
+    }
+  ],
+  "limitations": [
+    "CI snapshot, not an authorized publication",
+    "Live terminology content is not frozen; fresh runs may differ",
+    "CI mixes US Core 8.0.1 and 9.0.0 targets; both are retained"
+  ],
+  "packageHashExcludes": [
+    ".DS_Store",
+    ".index.cache",
+    ".index.db",
+    ".index.json"
+  ],
+  "packages": [
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "hl7.fhir.r4.core",
+      "requestedVersion": "4.0.1",
+      "source": "resumed snapshot",
+      "treeSha256": "524b8dc49efc9b7bb69d48a1ce011bcb23785d9c510a486e5782f59a507a69dd",
+      "version": "4.0.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "hl7.fhir.r4.examples",
+      "requestedVersion": "4.0.1",
+      "source": "resumed snapshot",
+      "treeSha256": "09c8bdee9805835a2c230584661d63191f97646d4217e6d213d71f76c79d504c",
+      "version": "4.0.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20230326152102",
+      "id": "hl7.fhir.r5.core",
+      "requestedVersion": "5.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "e154b703556f7c2f6c38fd5ac943ab0fb68fb6eaf1d77ef1bf88eb67b0de1708",
+      "version": "5.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20221128151516",
+      "id": "hl7.fhir.us.carin-bb",
+      "requestedVersion": "2.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "e6c1f4c32a342607cc2a95ff1869203e2dca99254b39e3469e17d64981b1a29d",
+      "version": "2.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20201021220137",
+      "id": "hl7.fhir.us.ccda",
+      "requestedVersion": "1.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "97a70a21aa07832d60d8cad83c637910bc19e4226c7d3b970c34ad863d609b3e",
+      "version": "1.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20240312185900",
+      "id": "hl7.fhir.us.ccda",
+      "requestedVersion": "1.2.0",
+      "source": "resumed snapshot",
+      "treeSha256": "e523a12eca99c609498ef53473bb1bf52e03c15a29f6b86b9fb7f758f8272aff",
+      "version": "1.2.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "hl7.fhir.us.core",
+      "requestedVersion": "3.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "dcf721eb7e88fa856f0ba4b838779ff01d15607313376288522ef814d58d77bb",
+      "version": "3.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20191106123717",
+      "id": "hl7.fhir.us.core",
+      "requestedVersion": "3.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "705c917138fc1e2ece7d21ae7f68ab2fee5ddd3e7c387058d100cd7d6a79390d",
+      "version": "3.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20200828105409",
+      "id": "hl7.fhir.us.core",
+      "requestedVersion": "3.1.1",
+      "source": "resumed snapshot",
+      "treeSha256": "f00d38d1e8f8f39e317a00f1c1b4b0a1879260d077b62e6462308337714af12c",
+      "version": "3.1.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20210628190945",
+      "id": "hl7.fhir.us.core",
+      "requestedVersion": "4.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "bf4675a34fc91ecf815a6892b7b4844216ec39482e71aebb6cf54d628f758f29",
+      "version": "4.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20230630140246",
+      "id": "hl7.fhir.us.core",
+      "requestedVersion": "6.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "3810390a00e811851a2cb16024e86ed2f89dd170212120009c3ece3332df135c",
+      "version": "6.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20240508153331",
+      "id": "hl7.fhir.us.core",
+      "requestedVersion": "7.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "86528a151331ca8de2b9af1153804dcea83bda926a925560e75076a94b9fa7e5",
+      "version": "7.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20251210034716",
+      "id": "hl7.fhir.us.core",
+      "requestedVersion": "8.0.1",
+      "source": "resumed snapshot",
+      "treeSha256": "450c6b675bc4fa5face6927c82d6ca70f17e64efa2c8bc86cf4b8c03a844bbbf",
+      "version": "8.0.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260531032750",
+      "id": "hl7.fhir.us.core",
+      "requestedVersion": "9.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "7ea002aa21f6050010cf40dd6a59407520a98ce4d7fb56c8359f9192e15dd4e6",
+      "version": "9.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20200828105409",
+      "id": "hl7.fhir.us.core.v311",
+      "requestedVersion": "3.1.1",
+      "source": "resumed snapshot",
+      "treeSha256": "e9e277735efe9c00b91a229ca250d993ceb70e2aa98491ef3e295c02eb4212f3",
+      "version": "3.1.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20241119105409",
+      "id": "hl7.fhir.us.core.v610",
+      "requestedVersion": "6.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "84d4a65f8db683816870da09ec563c5ccf014ffef11e029f0c19240366fb621f",
+      "version": "6.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20200828105409",
+      "id": "hl7.fhir.us.core.v700",
+      "requestedVersion": "7.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "e5cd27fd072516e0996a0fb326a7cec887eb532ae327cbbde612a863ed8af759",
+      "version": "7.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20250211035134",
+      "id": "hl7.fhir.us.davinci-cdex",
+      "requestedVersion": "2.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "3e1d5bfb376d2472aa1c8a29adf71b7c5ea3ae833e64cebadecda47aa828f10d",
+      "version": "2.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20231020141721",
+      "id": "hl7.fhir.us.davinci-crd",
+      "requestedVersion": "2.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "0b6e8f06a40f9d4c6f5112f45d81c37ab46ac5e64020a1880fd15ec75b641ba4",
+      "version": "2.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20241211184339",
+      "id": "hl7.fhir.us.davinci-crd",
+      "requestedVersion": "2.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "16e8bccfa92aebe302fce25706d406bf709535a530c882392041f5b648ae60e0",
+      "version": "2.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260327113228",
+      "id": "hl7.fhir.us.davinci-crd",
+      "requestedVersion": "2.2.1",
+      "source": "resumed snapshot",
+      "treeSha256": "7ca261735620ea15c655e8d2026a009040290bcc55075e2bf8782ca396f0cb8b",
+      "version": "2.2.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20241221154847",
+      "id": "hl7.fhir.us.davinci-dtr",
+      "requestedVersion": "2.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "5b156b4c118eb54dec88000fd5e9ee5881d371ab538422f9ec4d8abefaea15b3",
+      "version": "2.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "hl7.fhir.us.davinci-hrex",
+      "requestedVersion": "0.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "45d70c6048b9fe0ead7451b259f1b7d965d732cc665e2f0589271bc60ab730ed",
+      "version": "0.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20220323185542",
+      "id": "hl7.fhir.us.davinci-hrex",
+      "requestedVersion": "1.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "f196f1fa1f11376a8cec0fff62a0efc41b361f6b4de359b4fa3e0faf54c405e1",
+      "version": "1.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20241210164316",
+      "id": "hl7.fhir.us.davinci-hrex",
+      "requestedVersion": "1.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "0970eddd6a0a05d759166ab44281b995028d1a02ef11660da5d349e8a87b4184",
+      "version": "1.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260324171223",
+      "id": "hl7.fhir.us.davinci-hrex",
+      "requestedVersion": "1.2.0",
+      "source": "resumed snapshot",
+      "treeSha256": "29cff3f65901a6e978a1b23937b1bcce28c86984f606721e7d0a63657da734ab",
+      "version": "1.2.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20241220210310",
+      "id": "hl7.fhir.us.davinci-pas",
+      "requestedVersion": "2.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "11303db04cf5584c9d45eafce00e288d0aea1f9584edce9c5b7935446ffe7b12",
+      "version": "2.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260327135848",
+      "id": "hl7.fhir.us.davinci-pas",
+      "requestedVersion": "2.2.1",
+      "source": "resumed snapshot",
+      "treeSha256": "a7455bd88ddc83b648d528b747fea0265b597d824af7d18546709149a7f0d040",
+      "version": "2.2.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20211102161905",
+      "id": "hl7.fhir.us.dental-data-exchange",
+      "requestedVersion": "1.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "7c2873ba18b172597f69c1db88f22df168a3fcf5784959cacdbcf1b9d8a3185d",
+      "version": "1.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20200108194717",
+      "id": "hl7.fhir.us.odh",
+      "requestedVersion": "1.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "86780488b093b8888238ec5087dbeace261443c4a434a49c68ddcceca3c723bc",
+      "version": "1.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260921014804",
+      "id": "hl7.fhir.us.pacio-adi",
+      "requestedVersion": "current",
+      "source": "resumed snapshot",
+      "treeSha256": "4b7c6d363a16f138c57b613a682f45d00f473bd3150733280f38b9a6118aa7a2",
+      "version": "2.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260918232805",
+      "id": "hl7.fhir.us.pacio-pfe",
+      "requestedVersion": "current",
+      "source": "resumed snapshot",
+      "treeSha256": "1d75d6ff7486cb1b6b10d735ac8fe882c67d02105a6f73e51d7099b715f6cdea",
+      "version": "3.0.0-ballot"
+    },
+    {
+      "archiveSha256": "84fda65eca964c599337910d8f91857f91b6b8367b8d70383c5e60f6ce8448f3",
+      "buildDate": "20260910061134",
+      "id": "hl7.fhir.us.pacio-toc",
+      "requestedVersion": "1.0.0",
+      "source": "https://build.fhir.org/ig/HL7/fhir-transitions-of-care-ig/package.tgz",
+      "treeSha256": "88cb6539e947444cf42bd9c688bb0b59b2f3b7e7fc639bb524b71298c2f8d5d6",
+      "version": "1.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260904000612",
+      "id": "hl7.fhir.us.sdoh-clinicalcare",
+      "requestedVersion": "3.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "cfeb8054244558701b1820688c2f3ed447e32ec23db095e40f2fbf140e4cf144",
+      "version": "3.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260721210159",
+      "id": "hl7.fhir.us.smp",
+      "requestedVersion": "current",
+      "source": "resumed snapshot",
+      "treeSha256": "67c5a64f19a34e95e6a56dc8f41baf18ea0d35001a5b915e5b440f35171b2f15",
+      "version": "1.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20210806155718",
+      "id": "hl7.fhir.us.udap-security",
+      "requestedVersion": "0.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "c5302d0a2f6a8209be839dc833ccb1fb3b0d03b6e18b13313a5b4fcb63fbbf6e",
+      "version": "0.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20201204202910",
+      "id": "hl7.fhir.uv.bulkdata",
+      "requestedVersion": "1.0.1",
+      "source": "resumed snapshot",
+      "treeSha256": "60957b25b802ac3e49ddcb1785616e61f1635ebd796fc9e68f432feb4d8c99f6",
+      "version": "1.0.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20211126055611",
+      "id": "hl7.fhir.uv.bulkdata",
+      "requestedVersion": "2.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "436d7d2c4988edb6dbc5695742ac03210ec8f7943553ec15b2db4d141aab7cef",
+      "version": "2.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20251215230248",
+      "id": "hl7.fhir.uv.cds-hooks",
+      "requestedVersion": "3.0.0-ballot",
+      "source": "resumed snapshot",
+      "treeSha256": "a6a4ca32a91401809fd848ee8256c3b50735bd6d3c6201b105f2984dc514f417",
+      "version": "3.0.0-ballot"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20250312170058",
+      "id": "hl7.fhir.uv.cds-hooks-library",
+      "requestedVersion": "1.0.1",
+      "source": "resumed snapshot",
+      "treeSha256": "e1bbdb350590d5ca7e4d81ce7678522dae1631515c6768b0d186dc0958911359",
+      "version": "1.0.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20240312132930",
+      "id": "hl7.fhir.uv.extensions",
+      "requestedVersion": "5.1.0-snapshot1",
+      "source": "resumed snapshot",
+      "treeSha256": "7769594dc9c01ca586b415894acd8a4f8d3e66bd744168b75d0a6f6a9ecfb0ff",
+      "version": "5.1.0-snapshot1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20230326084631",
+      "id": "hl7.fhir.uv.extensions.r4",
+      "requestedVersion": "1.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "fe02924abd21cba9501d6e1435efd9be20d02a5f53cb0a369fd169eed1722f75",
+      "version": "1.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20240427183932",
+      "id": "hl7.fhir.uv.extensions.r4",
+      "requestedVersion": "5.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "37af0052635045bfe841eb0920696f71b16136c857bea9bda2ea4f221f7f2315",
+      "version": "5.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20250210214545",
+      "id": "hl7.fhir.uv.extensions.r4",
+      "requestedVersion": "5.2.0",
+      "source": "resumed snapshot",
+      "treeSha256": "eef84b532a897d48aa10d20492584d425fed7e5d2fa8b678f630094fc76b88ac",
+      "version": "5.2.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260516183205",
+      "id": "hl7.fhir.uv.extensions.r4",
+      "requestedVersion": "5.3.0",
+      "source": "resumed snapshot",
+      "treeSha256": "b872317f3562a8769a24bbbc785879b3d69953ec1e12d51dc45db35866e503fd",
+      "version": "5.3.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20250803062800",
+      "id": "hl7.fhir.uv.extensions.r4",
+      "requestedVersion": "5.3.0-ballot-tc1",
+      "source": "resumed snapshot",
+      "treeSha256": "60f90d7d7a8c83e671f536f7fae00d48504b9a357e47c01b100a7913504094b1",
+      "version": "5.3.0-ballot-tc1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260130021333",
+      "id": "hl7.fhir.uv.fhir-clinical-document",
+      "requestedVersion": "1.0.1",
+      "source": "resumed snapshot",
+      "treeSha256": "4329ffdb5ed5b81addcc5113c79b3bd802258fa5a9f1975525e152d65c3ebbd4",
+      "version": "1.0.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20250319143438",
+      "id": "hl7.fhir.uv.ipa",
+      "requestedVersion": "1.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "accf882b96381f44244db3829f5e995f4a1e67d08ab46d969ccf5608508dae02",
+      "version": "1.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20251003154744",
+      "id": "hl7.fhir.uv.ips",
+      "requestedVersion": "2.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "05f3420e6e1572ca5c1ec6c00899d8961417160832224c7bdba7c736e11d888f",
+      "version": "2.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20220308183243",
+      "id": "hl7.fhir.uv.sdc",
+      "requestedVersion": "3.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "b68b92382a7d35f305e5efd9f8058bee20093a36bc7da4d0984ecfa6b3a38ba8",
+      "version": "3.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260324161608",
+      "id": "hl7.fhir.uv.sdc",
+      "requestedVersion": "4.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "db9e58ace631c684b73c87c8636ab2193adc0274f2729eee6a664c8a0863200a",
+      "version": "4.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20211126051155",
+      "id": "hl7.fhir.uv.smart-app-launch",
+      "requestedVersion": "2.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "d0b27746a0d415fb2b657046dcd5e457dfe4a370741f322e73e50d9d018b9959",
+      "version": "2.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20230418133402",
+      "id": "hl7.fhir.uv.smart-app-launch",
+      "requestedVersion": "2.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "fdedfec265db58bd0d91c631d01244b4e6a971cea57c44c9a1597f2d2b4c300d",
+      "version": "2.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20240430191219",
+      "id": "hl7.fhir.uv.smart-app-launch",
+      "requestedVersion": "2.2.0",
+      "source": "resumed snapshot",
+      "treeSha256": "6bd37f4343ccba4cea5b4744f35bb4330021650553f7baaaea253dc0eefa65de",
+      "version": "2.2.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20230111153412",
+      "id": "hl7.fhir.uv.subscriptions-backport.r4",
+      "requestedVersion": "1.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "b3b86276a9339427930fa2a47017afc7ea85fa628e6ee112301b2e6031b33f9a",
+      "version": "1.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260324111330",
+      "id": "hl7.fhir.uv.tools.r4",
+      "requestedVersion": "1.1.2",
+      "source": "resumed snapshot",
+      "treeSha256": "4fae64bcfd54d4c0bb72454d10d450e51277465da98aaeace1cbc9297bf83b1e",
+      "version": "1.1.2"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260320154041",
+      "id": "hl7.fhir.uv.xver-r5.r4",
+      "requestedVersion": "0.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "e112377ba0941c9630ee9fd86ad3a80568a4e2b6e4ae407b5dc31ab241815eeb",
+      "version": "0.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "hl7.fhir.xver-extensions",
+      "requestedVersion": "0.1.0",
+      "source": "local-package-cache (content fingerprinted)",
+      "treeSha256": "136bc04c3ad9dac2327f714dc5589cecc7201121187af7a1f1e4dd431868f8f4",
+      "version": "0.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20200509124605",
+      "id": "hl7.terminology",
+      "requestedVersion": "1.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "f0ace441f8af1095d7c624aa53997e595793060c9970d9167bf4b702e5ebaa41",
+      "version": "1.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20240309105307",
+      "id": "hl7.terminology",
+      "requestedVersion": "5.5.0",
+      "source": "resumed snapshot",
+      "treeSha256": "12d11018a352a2d183d1b2ebc6672f5f1ed94ce5ea6790151be45d393de52fea",
+      "version": "5.5.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20221104181837",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "5.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "51464bc9d523e3ce496219b1154903c8b271be055ad6d7c89c8d18a4b03eae5f",
+      "version": "5.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20230908173357",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "5.3.0",
+      "source": "resumed snapshot",
+      "treeSha256": "5436ad3771890e25e1bb82dd9e20a978f63f499a5d1958f1f38854ce51b07773",
+      "version": "5.3.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20240309105307",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "5.5.0",
+      "source": "resumed snapshot",
+      "treeSha256": "d53c4380320a05e7c907d213e05095b2e201a13028ba76ead893da56059a366a",
+      "version": "5.5.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20241117101131",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "6.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "678c763f410a9bd4824e2741328f11fea24b240bb18096abd5f8c98c894d00ac",
+      "version": "6.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20250122181420",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "6.2.0",
+      "source": "resumed snapshot",
+      "treeSha256": "f5dffa0924ecabf14e134165e8d149f12c53a751b4fa28dcbe509f0cf57afe37",
+      "version": "6.2.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20250707073525",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "6.5.0",
+      "source": "resumed snapshot",
+      "treeSha256": "47a35e240a114eec83cdb063ee63147912773a096bdd2cc3b4e035708e21e0e3",
+      "version": "6.5.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20251115125611",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "7.0.0",
+      "source": "resumed snapshot",
+      "treeSha256": "a8d4e24aee6955e52e126c812d60dd7e9044c0a97d166bf5ff084bd4364ac9e5",
+      "version": "7.0.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20251211215612",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "7.0.1",
+      "source": "resumed snapshot",
+      "treeSha256": "68a7268d33deeef133933b87f4ccf83b12357148e6a2537c1c3f075f8932f26b",
+      "version": "7.0.1"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260308181717",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "7.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "3c351c4abaf7d099c1ed688fd93415c2b1a5b6ea6538c42a08e97f49b87d7b6c",
+      "version": "7.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260614132026",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "7.2.0",
+      "source": "resumed snapshot",
+      "treeSha256": "ed6aee3b7ccbe993a5e5695f5aef9fba3a379a2874ef23fbec6b36435e095478",
+      "version": "7.2.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20260727092731",
+      "id": "hl7.terminology.r4",
+      "requestedVersion": "7.3.0",
+      "source": "resumed snapshot",
+      "treeSha256": "c7a65a0190ceefa8307e62bafadd2e369d6cbe4e5ca01e7b9fd49efb5a055915",
+      "version": "7.3.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20230908173357",
+      "id": "hl7.terminology.r5",
+      "requestedVersion": "5.3.0",
+      "source": "resumed snapshot",
+      "treeSha256": "e21c0bfe76f77f2887418121b71334c5a4a3eafab0558544af59a6fae806624b",
+      "version": "5.3.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": "20220224165519",
+      "id": "ihe.formatcode.fhir",
+      "requestedVersion": "1.1.0",
+      "source": "resumed snapshot",
+      "treeSha256": "dd84d5586496387f3a6ace008857d8590a7b4330043f7bdf44f43773a6c0fda7",
+      "version": "1.1.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "us.cdc.phinvads",
+      "requestedVersion": "0.12.0",
+      "source": "resumed snapshot",
+      "treeSha256": "1b02c77879d84f4b09d7b3b60013ca25c78d8156ca7b56c3b8e7c3f10f761be7",
+      "version": "0.12.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "us.nlm.vsac",
+      "requestedVersion": "0.11.0",
+      "source": "resumed snapshot",
+      "treeSha256": "7130602e0da67a72d566149191c8bd30e44ddb3b18ed525e6dbeaa6107c9e0e7",
+      "version": "0.11.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "us.nlm.vsac",
+      "requestedVersion": "0.18.0",
+      "source": "resumed snapshot",
+      "treeSha256": "66464b8e2201955145cba931b0f4864f11910312ce7725529ce6d2f8e00d72be",
+      "version": "0.18.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "us.nlm.vsac",
+      "requestedVersion": "0.19.0",
+      "source": "resumed snapshot",
+      "treeSha256": "40e524d0f62ebe43f0d74f76564d66216fda12ef7bb5870d60b34bb0b80aad73",
+      "version": "0.19.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "us.nlm.vsac",
+      "requestedVersion": "0.24.0",
+      "source": "resumed snapshot",
+      "treeSha256": "7d0c4a8e65df0b6661e458d77675fcd2784df41102886235e1fe166a3ae0b7eb",
+      "version": "0.24.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "us.nlm.vsac",
+      "requestedVersion": "0.3.0",
+      "source": "resumed snapshot",
+      "treeSha256": "a0e19a010bd695adc68816aa0257e9e6e157646e6d07cf0e18acb8ad03504015",
+      "version": "0.3.0"
+    },
+    {
+      "archiveSha256": null,
+      "buildDate": null,
+      "id": "us.nlm.vsac",
+      "requestedVersion": "0.7.0",
+      "source": "resumed snapshot",
+      "treeSha256": "2045882917ccf0bbd33a12843b0f93b249d633c2f6eec4e917e938ba75223f9d",
+      "version": "0.7.0"
+    }
+  ],
+  "rootArchiveSha256": "84fda65eca964c599337910d8f91857f91b6b8367b8d70383c5e60f6ce8448f3",
+  "validator": {
+    "sha256": "1106b9d58f9e363e47bea7c4fc065841e5fc91fe9d062775c3bfdd212bd653cc",
+    "version": "6.10.4"
+  }
+}
