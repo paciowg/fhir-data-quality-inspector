@@ -4,6 +4,8 @@ A standalone application which analyzes FHIR data in context of one or more IGs 
 
 The initial scope will test the PACIO Transitions of Care (TOC) FHIR IG in support of a developing CMS I-CARE quality measure with subsequent use cases that apply to other CMS quality measures.
 
+See [Run on GitHub](docs/github-deployment.md) for the live Inspector in a private Codespace and the simulated demo on GitHub Pages.
+
 ## Initial connected prototype
 
 The connected prototype uses the TOC CI package, the configured PACIO R4 open server, a local HL7 validator, and real terminology API calls. Only synthetic demonstration data is supported.

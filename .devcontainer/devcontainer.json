@@ -1,0 +1,13 @@
+{
+  "name": "FHIR Data Quality Inspector",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "25"
+    }
+  },
+  "hostRequirements": {
+    "cpus": 4
+  },
+  "postCreateCommand": "command -v curl && java -version && ./scripts/setup.sh"
+}
