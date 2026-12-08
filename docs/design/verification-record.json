@@ -1,0 +1,398 @@
+{
+  "verifiedAt": "2026-09-22T00:23:00Z",
+  "scope": "Initial synthetic-data prototype; not production or official I-CARE certification",
+  "localTests": {
+    "inspectorPython": 37,
+    "existingUiNode": 18,
+    "reportingCorePython": 12,
+    "allPassed": true
+  },
+  "liveTerminologyContract": [
+    {
+      "case": "baseline",
+      "counts": {
+        "fail": 0,
+        "pass": 54,
+        "unknown": 0
+      },
+      "passed": true
+    },
+    {
+      "case": "invalid-code",
+      "message": "Unknown code 'NOT-A-LOINC-CODE' in the CodeSystem 'http://loinc.org' version '2.82'",
+      "passed": true,
+      "status": "fail"
+    },
+    {
+      "case": "wrong-display",
+      "message": "Wrong Display Name 'Body weight' for http://loinc.org#8867-4. Valid display is one of 9 choices: 'Heart rate' (en-US), 'Heart rate' (en-US), 'Herzfrequenz' (de-DE), 'Ritmo cardiaco:No especificado :Punto temporal:NRat:Cuantitativo:' (es-MX), 'Hartslagfrequentie [aantal/tijd]' (nl-NL), 'Heart rate' (en-US), 'latido card\u00edaco:\u00edndice num\u00e9rico:punto en el tiempo:XXX:cuantitativo:' (es-AR), 'Heart rate' (pt-BR) or 'Puls' (de-AT) (for the language(s) '--')",
+      "passed": true,
+      "status": "fail"
+    },
+    {
+      "case": "wrong-binding",
+      "message": "No valid coding was found for the value set 'http://hl7.org/fhir/ValueSet/allergyintolerance-clinical|4.0.1'",
+      "passed": true,
+      "status": "fail"
+    }
+  ],
+  "browser": {
+    "passed": [
+      "report URL restore",
+      "severity filter",
+      "finding search",
+      "terminology tab",
+      "provenance tab",
+      "raw Bundle JSON",
+      "manifest tab",
+      "report JSON download",
+      "run history",
+      "captured-evidence replay"
+    ],
+    "responsiveWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "consoleErrors": 0,
+    "screenshots": [
+      "output/playwright/live-report-desktop.png",
+      "output/playwright/live-report-mobile.png"
+    ]
+  },
+  "wordSupplement": {
+    "renderedPages": 5,
+    "allPagesVisuallyReviewed": true,
+    "originalUserWordGuidePreserved": true
+  },
+  "runs": [
+    {
+      "runId": "c196f6c0d4924f5595bf11695938c168",
+      "startedAt": "2026-09-21T23:58:57.548756Z",
+      "finishedAt": "2026-09-22T00:05:34.654769Z",
+      "job": "completed",
+      "conformance": "fail",
+      "coverage": "incomplete",
+      "integrity": "pass",
+      "readiness": "indeterminate",
+      "counts": {
+        "error": 1,
+        "information": 25,
+        "warning": 24
+      },
+      "document": {
+        "bundleId": "dqi-e28cd58fc6a5-bundle",
+        "documentReferenceId": "dqi-e28cd58fc6a5-index",
+        "identifier": {
+          "system": "https://example.org/dqi/documents",
+          "value": "dqi-e28cd58fc6a5"
+        },
+        "timestamp": "2026-09-21T23:54:46.353518Z",
+        "title": "Synthetic rehabilitation transition summary"
+      },
+      "terminologyCounts": {
+        "fail": 0,
+        "pass": 54,
+        "unknown": 0
+      },
+      "reportSha256": "4c849413a7d7efd4dc2a9d5c3fb7e73706fe4bef2e4e08ec266f0e0f5119d63c",
+      "manifest": {
+        "applicationSha256": "c6428a51ab399ba2a83bd3c259ffd25965fbbe7fe9bfa68575b8dca0aef707de",
+        "baselineSha256": "31d752a006f3082d0820d6dc4ad9e44d94a0ce7ccd521a278b40e441fe3c8386",
+        "configurationSha256": "7ba291d638ef5fa484cdb12c7483bd2bd3d4c37daf2545514707880e19a7fe32",
+        "java": "java version \"24.0.2\" 2025-07-15\nJava(TM) SE Runtime Environment (build 24.0.2+12-54)\nJava HotSpot(TM) 64-Bit Server VM (build 24.0.2+12-54, mixed mode, sharing)",
+        "terminologyReproducibility": "Responses captured; live content is not pinned. Replay uses captured evidence."
+      },
+      "errors": [
+        {
+          "evidence": {
+            "locations": [
+              "Bundle.entry[9]"
+            ],
+            "target": "Bundle"
+          },
+          "expressions": [
+            "Bundle.entry[9]"
+          ],
+          "jsonPointer": "",
+          "message": "Profile http://hl7.org/fhir/us/pacio-toc/StructureDefinition/TOC-Bundle|1.0.0, Element matches more than one slice - simple-observation, vital-signs",
+          "ruleId": "invalid",
+          "severity": "error",
+          "source": "hl7-validator",
+          "target": "Bundle"
+        }
+      ],
+      "replay": null
+    },
+    {
+      "runId": "27cc5c91ef3c4a82b4fc912d9c450bcc",
+      "startedAt": "2026-09-22T00:05:34.658826Z",
+      "finishedAt": "2026-09-22T00:11:52.828605Z",
+      "job": "completed",
+      "conformance": "fail",
+      "coverage": "incomplete",
+      "integrity": "pass",
+      "readiness": "indeterminate",
+      "counts": {
+        "error": 2,
+        "information": 22,
+        "warning": 24
+      },
+      "document": {
+        "bundleId": "dqi-ffca600a28d8-bundle",
+        "documentReferenceId": "dqi-ffca600a28d8-index",
+        "identifier": {
+          "system": "https://example.org/dqi/documents",
+          "value": "dqi-ffca600a28d8"
+        },
+        "timestamp": "2026-09-22T00:02:43.295246Z",
+        "title": "Synthetic rehabilitation transition summary"
+      },
+      "terminologyCounts": {
+        "fail": 1,
+        "pass": 53,
+        "unknown": 0
+      },
+      "reportSha256": "674167f8ac4faee7fd8941bda42f80c2b9b72081da09f87e3f0c6141a738458e",
+      "manifest": {
+        "applicationSha256": "6172924b10e94dc48024da9f83a06958c26a55b3812f86d1a25e2de4aaa18e26",
+        "baselineSha256": "ecbd293434c7de22ea43611e2e135edbfbe764843b06113a17b79d0c74daf34f",
+        "configurationSha256": "7ba291d638ef5fa484cdb12c7483bd2bd3d4c37daf2545514707880e19a7fe32",
+        "java": "java version \"24.0.2\" 2025-07-15\nJava(TM) SE Runtime Environment (build 24.0.2+12-54)\nJava HotSpot(TM) 64-Bit Server VM (build 24.0.2+12-54, mixed mode, sharing)",
+        "terminologyReproducibility": "Responses captured; live content is not pinned. Replay uses captured evidence."
+      },
+      "errors": [
+        {
+          "evidence": {
+            "locations": [
+              "Bundle.entry[9]"
+            ],
+            "target": "Bundle"
+          },
+          "expressions": [
+            "Bundle.entry[9]"
+          ],
+          "jsonPointer": "",
+          "message": "Profile http://hl7.org/fhir/us/pacio-toc/StructureDefinition/TOC-Bundle|1.0.0, Element matches more than one slice - simple-observation, vital-signs",
+          "ruleId": "invalid",
+          "severity": "error",
+          "source": "hl7-validator",
+          "target": "Bundle"
+        },
+        {
+          "evidence": {
+            "parameter": [
+              {
+                "name": "url",
+                "valueUri": "http://loinc.org"
+              },
+              {
+                "name": "coding",
+                "valueCoding": {
+                  "code": "NOT-A-LOINC-CODE",
+                  "display": "Invalid synthetic code",
+                  "system": "http://loinc.org"
+                }
+              }
+            ],
+            "resourceType": "Parameters"
+          },
+          "jsonPointer": "/entry/9/resource/code/coding/0",
+          "message": "Unknown code 'NOT-A-LOINC-CODE' in the CodeSystem 'http://loinc.org' version '2.82'",
+          "ruleId": "TX-FAIL",
+          "severity": "error",
+          "source": "terminology"
+        }
+      ],
+      "replay": null
+    },
+    {
+      "runId": "0c57072962f04857a5be70f6db76d23d",
+      "startedAt": "2026-09-22T00:12:55.923315Z",
+      "finishedAt": "2026-09-22T00:21:09.363806Z",
+      "job": "completed",
+      "conformance": "fail",
+      "coverage": "incomplete",
+      "integrity": "pass",
+      "readiness": "indeterminate",
+      "counts": {
+        "error": 2,
+        "information": 22,
+        "warning": 24
+      },
+      "document": {
+        "bundleId": "dqi-ffca600a28d8-bundle",
+        "compositionDate": "2026-09-22T00:02:43.295246Z",
+        "docStatus": "final",
+        "documentReferenceId": "dqi-ffca600a28d8-index",
+        "identifier": {
+          "system": "https://example.org/dqi/documents",
+          "value": "dqi-ffca600a28d8"
+        },
+        "indexDate": "2026-09-22T00:02:43.295246Z",
+        "masterIdentifier": null,
+        "status": "current",
+        "timestamp": "2026-09-22T00:02:43.295246Z",
+        "title": "Synthetic rehabilitation transition summary"
+      },
+      "terminologyCounts": {
+        "fail": 1,
+        "pass": 55,
+        "unknown": 0
+      },
+      "reportSha256": "27784ea906b99adf771c3f1f91f277f23d9e5a45e64991510d0ee60c04b9c0fd",
+      "manifest": {
+        "applicationSha256": "8fcb23875373b25dd35c127b02a40b807741e2f3085bf4f00d4b7a268c0deaaa",
+        "baselineSha256": "ecbd293434c7de22ea43611e2e135edbfbe764843b06113a17b79d0c74daf34f",
+        "configurationSha256": "7ba291d638ef5fa484cdb12c7483bd2bd3d4c37daf2545514707880e19a7fe32",
+        "java": "java version \"24.0.2\" 2025-07-15\nJava(TM) SE Runtime Environment (build 24.0.2+12-54)\nJava HotSpot(TM) 64-Bit Server VM (build 24.0.2+12-54, mixed mode, sharing)",
+        "terminologyReproducibility": "Responses captured; live content is not pinned. Replay uses captured evidence."
+      },
+      "errors": [
+        {
+          "evidence": {
+            "locations": [
+              "Bundle.entry[9]"
+            ],
+            "target": "Bundle"
+          },
+          "expressions": [
+            "Bundle.entry[9]"
+          ],
+          "jsonPointer": "",
+          "message": "Profile http://hl7.org/fhir/us/pacio-toc/StructureDefinition/TOC-Bundle|1.0.0, Element matches more than one slice - simple-observation, vital-signs",
+          "ruleId": "invalid",
+          "severity": "error",
+          "source": "hl7-validator",
+          "target": "Bundle"
+        },
+        {
+          "evidence": {
+            "parameter": [
+              {
+                "name": "url",
+                "valueUri": "http://loinc.org"
+              },
+              {
+                "name": "coding",
+                "valueCoding": {
+                  "code": "NOT-A-LOINC-CODE",
+                  "display": "Invalid synthetic code",
+                  "system": "http://loinc.org"
+                }
+              }
+            ],
+            "resourceType": "Parameters"
+          },
+          "jsonPointer": "/entry/9/resource/code/coding/0",
+          "message": "Unknown code 'NOT-A-LOINC-CODE' in the CodeSystem 'http://loinc.org' version '2.82'",
+          "ruleId": "TX-FAIL",
+          "severity": "error",
+          "source": "terminology",
+          "target": "Bundle"
+        }
+      ],
+      "replay": null
+    },
+    {
+      "runId": "0fcb110173064ecead840727dac2b6ac",
+      "startedAt": "2026-09-22T00:22:19.897123Z",
+      "finishedAt": "2026-09-22T00:22:19.966260Z",
+      "job": "completed",
+      "conformance": "fail",
+      "coverage": "incomplete",
+      "integrity": "pass",
+      "readiness": "indeterminate",
+      "counts": {
+        "error": 2,
+        "information": 22,
+        "warning": 24
+      },
+      "document": {
+        "bundleId": "dqi-ffca600a28d8-bundle",
+        "compositionDate": "2026-09-22T00:02:43.295246Z",
+        "docStatus": "final",
+        "documentReferenceId": "dqi-ffca600a28d8-index",
+        "identifier": {
+          "system": "https://example.org/dqi/documents",
+          "value": "dqi-ffca600a28d8"
+        },
+        "indexDate": "2026-09-22T00:02:43.295246Z",
+        "masterIdentifier": null,
+        "status": "current",
+        "timestamp": "2026-09-22T00:02:43.295246Z",
+        "title": "Synthetic rehabilitation transition summary"
+      },
+      "terminologyCounts": {
+        "fail": 1,
+        "pass": 55,
+        "unknown": 0
+      },
+      "reportSha256": "4436f0ecf77d5ce421387a9b4026da4dc1dc26027cfaf9c5cb4ead96bd5fe1ea",
+      "manifest": {
+        "applicationSha256": "8fcb23875373b25dd35c127b02a40b807741e2f3085bf4f00d4b7a268c0deaaa",
+        "baselineSha256": "ecbd293434c7de22ea43611e2e135edbfbe764843b06113a17b79d0c74daf34f",
+        "configurationSha256": "7ba291d638ef5fa484cdb12c7483bd2bd3d4c37daf2545514707880e19a7fe32",
+        "java": "java version \"24.0.2\" 2025-07-15\nJava(TM) SE Runtime Environment (build 24.0.2+12-54)\nJava HotSpot(TM) 64-Bit Server VM (build 24.0.2+12-54, mixed mode, sharing)",
+        "terminologyReproducibility": "Responses captured; live content is not pinned. Replay uses captured evidence."
+      },
+      "errors": [
+        {
+          "evidence": {
+            "locations": [
+              "Bundle.entry[9]"
+            ],
+            "target": "Bundle"
+          },
+          "expressions": [
+            "Bundle.entry[9]"
+          ],
+          "jsonPointer": "",
+          "message": "Profile http://hl7.org/fhir/us/pacio-toc/StructureDefinition/TOC-Bundle|1.0.0, Element matches more than one slice - simple-observation, vital-signs",
+          "ruleId": "invalid",
+          "severity": "error",
+          "source": "hl7-validator",
+          "target": "Bundle"
+        },
+        {
+          "evidence": {
+            "parameter": [
+              {
+                "name": "url",
+                "valueUri": "http://loinc.org"
+              },
+              {
+                "name": "coding",
+                "valueCoding": {
+                  "code": "NOT-A-LOINC-CODE",
+                  "display": "Invalid synthetic code",
+                  "system": "http://loinc.org"
+                }
+              }
+            ],
+            "resourceType": "Parameters"
+          },
+          "jsonPointer": "/entry/9/resource/code/coding/0",
+          "message": "Unknown code 'NOT-A-LOINC-CODE' in the CodeSystem 'http://loinc.org' version '2.82'",
+          "ruleId": "TX-FAIL",
+          "severity": "error",
+          "source": "terminology",
+          "target": "Bundle"
+        }
+      ],
+      "replay": {
+        "matched": true,
+        "meaning": "Verified original evidence hashes and reproduced stored observations; no fresh clinical or terminology evaluation",
+        "mode": "verified-capture-replay"
+      }
+    }
+  ],
+  "limitations": [
+    "TOC overlapping observation slices retained as conformance error",
+    "Default full IG binding coverage incomplete",
+    "Official I-CARE rules not implemented",
+    "Live terminology content not frozen; replay verifies captured observations, not fresh validator execution",
+    "Cold Java validation takes approximately six minutes total; two-minute target unmet"
+  ]
+}

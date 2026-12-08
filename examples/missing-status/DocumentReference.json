@@ -1,0 +1,75 @@
+{
+  "author": [
+    {
+      "reference": "https://gw.interop.community/pacior4test/open/PractitionerRole/dqi-example-missing-status-role"
+    }
+  ],
+  "category": [
+    {
+      "coding": [
+        {
+          "code": "clinical-note",
+          "display": "Clinical Note",
+          "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category"
+        }
+      ]
+    }
+  ],
+  "content": [
+    {
+      "attachment": {
+        "contentType": "application/fhir+json",
+        "creation": "2026-09-21T23:57:05.849243Z",
+        "title": "Synthetic rehabilitation transition summary",
+        "url": "https://gw.interop.community/pacior4test/open/Bundle/dqi-example-missing-status-bundle"
+      }
+    }
+  ],
+  "context": {
+    "encounter": [
+      {
+        "reference": "https://gw.interop.community/pacior4test/open/Encounter/dqi-example-missing-status-encounter"
+      }
+    ],
+    "period": {
+      "end": "2026-09-21T12:00:00Z",
+      "start": "2026-09-14T09:00:00Z"
+    }
+  },
+  "custodian": {
+    "reference": "https://gw.interop.community/pacior4test/open/Organization/dqi-example-missing-status-org"
+  },
+  "date": "2026-09-21T23:57:05.849243Z",
+  "description": "SYNTHETIC Inspector POC: missing-status",
+  "docStatus": "final",
+  "id": "dqi-example-missing-status-index",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/us/pacio-toc/StructureDefinition/TOC-DocumentReference"
+    ],
+    "tag": [
+      {
+        "code": "inspector-poc-v1",
+        "system": "https://example.org/fhir-data-quality-inspector/scenario"
+      },
+      {
+        "code": "missing-status",
+        "system": "https://example.org/fhir-data-quality-inspector/scenario"
+      }
+    ]
+  },
+  "resourceType": "DocumentReference",
+  "status": "current",
+  "subject": {
+    "reference": "https://gw.interop.community/pacior4test/open/Patient/dqi-example-missing-status-patient"
+  },
+  "type": {
+    "coding": [
+      {
+        "code": "18761-7",
+        "display": "Transfer Summary Note",
+        "system": "http://loinc.org"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "sourceId": "pacior4test",
+  "fhirBase": "https://gw.interop.community/pacior4test/open",
+  "terminologyBase": "https://tx.fhir.org/r4",
+  "ciPackageUrl": "https://build.fhir.org/ig/HL7/fhir-transitions-of-care-ig/package.tgz",
+  "profiles": {
+    "Bundle": "http://hl7.org/fhir/us/pacio-toc/StructureDefinition/TOC-Bundle",
+    "Composition": "http://hl7.org/fhir/us/pacio-toc/StructureDefinition/TOC-Composition",
+    "DocumentReference": "http://hl7.org/fhir/us/pacio-toc/StructureDefinition/TOC-DocumentReference"
+  },
+  "demoTagSystem": "https://example.org/fhir-data-quality-inspector/scenario",
+  "selectionMode": "last-updated-proxy",
+  "maxBytes": 20971520,
+  "maxPages": 100,
+  "requestTimeoutSeconds": 30,
+  "validatorTimeoutSeconds": 300,
+  "validatorVersion": "6.10.4",
+  "validatorTerminology": false
+}

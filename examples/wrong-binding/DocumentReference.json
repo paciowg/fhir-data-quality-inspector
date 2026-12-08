@@ -1,0 +1,75 @@
+{
+  "author": [
+    {
+      "reference": "https://gw.interop.community/pacior4test/open/PractitionerRole/dqi-example-wrong-binding-role"
+    }
+  ],
+  "category": [
+    {
+      "coding": [
+        {
+          "code": "clinical-note",
+          "display": "Clinical Note",
+          "system": "http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category"
+        }
+      ]
+    }
+  ],
+  "content": [
+    {
+      "attachment": {
+        "contentType": "application/fhir+json",
+        "creation": "2026-09-21T23:57:05.846006Z",
+        "title": "Synthetic rehabilitation transition summary",
+        "url": "https://gw.interop.community/pacior4test/open/Bundle/dqi-example-wrong-binding-bundle"
+      }
+    }
+  ],
+  "context": {
+    "encounter": [
+      {
+        "reference": "https://gw.interop.community/pacior4test/open/Encounter/dqi-example-wrong-binding-encounter"
+      }
+    ],
+    "period": {
+      "end": "2026-09-21T12:00:00Z",
+      "start": "2026-09-14T09:00:00Z"
+    }
+  },
+  "custodian": {
+    "reference": "https://gw.interop.community/pacior4test/open/Organization/dqi-example-wrong-binding-org"
+  },
+  "date": "2026-09-21T23:57:05.846006Z",
+  "description": "SYNTHETIC Inspector POC: wrong-binding",
+  "docStatus": "final",
+  "id": "dqi-example-wrong-binding-index",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/us/pacio-toc/StructureDefinition/TOC-DocumentReference"
+    ],
+    "tag": [
+      {
+        "code": "inspector-poc-v1",
+        "system": "https://example.org/fhir-data-quality-inspector/scenario"
+      },
+      {
+        "code": "wrong-binding",
+        "system": "https://example.org/fhir-data-quality-inspector/scenario"
+      }
+    ]
+  },
+  "resourceType": "DocumentReference",
+  "status": "current",
+  "subject": {
+    "reference": "https://gw.interop.community/pacior4test/open/Patient/dqi-example-wrong-binding-patient"
+  },
+  "type": {
+    "coding": [
+      {
+        "code": "18761-7",
+        "display": "Transfer Summary Note",
+        "system": "http://loinc.org"
+      }
+    ]
+  }
+}
