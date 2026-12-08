@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram name="System context and inspection components" id="architecture">
+    <mxGraphModel dx="1000" dy="575" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1000" pageHeight="575">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sender" value="Sending system&#10;Provider organization" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="10" y="20" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="server" value="FHIR R4 server&#10;Document + index" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="375" y="20" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="iqies" value="iQIES or operator&#10;Inspection caller" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="740" y="20" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sut" value="Inspector system under test" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F7F9FA;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;dashed=1;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="10" y="230" width="980" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="connector" value="Discover + fetch&#10;Source connector" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="30" y="300" width="210" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="graph" value="Capture + resolve&#10;Evidence + identity" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="270" y="300" width="210" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="validator" value="Validate + rules&#10;Explicit rule packs" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="510" y="300" width="210" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="report" value="Report&#10;JSON and HTML" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#EAF1F5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="750" y="300" width="210" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="deps" value="Local validator + terminology&#10;Locked IG packages" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F5F0E5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="370" y="490" width="340" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="engine" value="Measure engine&#10;Future adapter" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F5F0E5;strokeColor=#7290A3;fontColor=#182F40;fontSize=22;fontFamily=Calibri;" vertex="1" parent="1">
+          <mxGeometry x="750" y="490" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="submit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="sender" target="server">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="submit-label" value="Submit" style="text;html=0;fontSize=20;fontColor=#365267;" vertex="1" parent="1">
+          <mxGeometry x="172" y="30" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="read" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" edge="1" parent="1" source="server" target="connector">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="190" />
+              <mxPoint x="135" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="read-label" value="Read selected input" style="text;html=0;fontSize=20;fontColor=#365267;" vertex="1" parent="1">
+          <mxGeometry x="150" y="156" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="call" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5476190476190477;entryY=0.0;entryPerimeter=0;" edge="1" parent="1" source="iqies" target="report">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="call-label" value="API request" style="text;html=0;fontSize=20;fontColor=#365267;" vertex="1" parent="1">
+          <mxGeometry x="630" y="178" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="flow0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=1.0;exitY=0.49411764705882355;exitPerimeter=0;entryX=0.0;entryY=0.49411764705882355;entryPerimeter=0;" edge="1" parent="1" source="connector" target="graph">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=1.0;exitY=0.49411764705882355;exitPerimeter=0;entryX=0.0;entryY=0.49411764705882355;entryPerimeter=0;" edge="1" parent="1" source="graph" target="validator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=1.0;exitY=0.49411764705882355;exitPerimeter=0;entryX=0.0;entryY=0.49411764705882355;entryPerimeter=0;" edge="1" parent="1" source="validator" target="report">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="local" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;exitX=0.7205882352941176;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;" edge="1" parent="1" source="deps" target="validator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="future" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;strokeColor=#365267;strokeWidth=2;fontSize=20;dashed=1;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" edge="1" parent="1" source="report" target="engine">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

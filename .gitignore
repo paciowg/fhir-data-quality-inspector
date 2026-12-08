@@ -1,0 +1,8 @@
+# Local browser automation sessions and transient download checks.
+.playwright-cli/
+output/playwright/exported-report.json
+.runtime/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FHIR Inspector | Live prototype</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E">
+  <link rel="stylesheet" href="/prototype/styles.css">
+  <link rel="stylesheet" href="/live/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/live/">FHIR Inspector</a>
+      <div class="workspace-label">CONNECTED WORKSPACE</div>
+      <nav><a class="nav-item active" href="/live/">Live inspection</a><a class="nav-item" href="/prototype/">Simulated UI scenarios</a></nav>
+      <div class="sidebar-context"><span class="eyebrow">BASELINE</span><h3>PACIO TOC CI</h3><p>FHIR R4 / frozen package snapshot</p><div class="sidebar-divider"></div><span class="eyebrow">MEASURE CONTEXT</span><p>I-CARE exploration</p><small>Illustrative readiness only.<br>No official measure calculation.</small></div>
+      <div class="sidebar-bottom">Local prototype / synthetic data</div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><span>WORKSPACE / LIVE ADAPTERS</span><span class="demo-pill">INITIAL PROTOTYPE</span></header>
+      <main id="main" tabindex="-1">
+        <div class="page-heading"><div><h1>Inspect the real exchange</h1><p>Captured FHIR documents, local HL7 validation, and live terminology evidence.</p></div></div>
+        <div class="simulation-note"><strong>Real adapters / open test server.</strong><span>Search current TOC documents by type 18761-7. The open server does not verify sender identity.</span></div>
+        <section class="panel live-controls" aria-label="Run controls">
+          <div><span class="eyebrow">CONFIGURED FHIR SOURCE</span><p id="source">Loading configuration...</p></div>
+          <p id="validator-version" class="small-copy"></p>
+          <form id="document-search"><h2>Find a TOC document</h2><div class="document-search-grid">
+            <label>Author name<input name="author" maxlength="120" placeholder="Given or family name"></label>
+            <label>Author type<select name="authorType" aria-label="Author type"><option value="PractitionerRole">Practitioner role</option><option>Practitioner</option><option>Organization</option><option>Patient</option><option>RelatedPerson</option></select></label>
+            <label>Organization name<input name="organization" maxlength="120"></label>
+            <label>Organization relationship<select name="organizationRole" aria-label="Organization relationship"><option value="custodian">Document custodian</option><option value="author">Author's organization</option></select></label>
+            <label>Patient first name<input name="given" maxlength="120" autocomplete="off"></label>
+            <label>Patient last name<input name="family" maxlength="120" autocomplete="off"></label>
+          </div><div class="live-actions"><button id="search-documents" type="submit" class="button primary">Search TOC documents</button><button id="clear-document" type="button" class="button secondary">Clear / new document</button></div></form>
+          <p class="small-copy">Filters are sent to the FHIR server and combined with AND. Names use FHIR prefix matching. Organization filters require linked Organization resources; a display-only organization cannot match a chained search.</p>
+          <p class="small-copy">Newest first by server last updated (submission-time proxy). Edits can change this order; document date is shown separately.</p>
+          <p id="search-status" role="status"></p><div id="document-results"></div>
+          <details><summary>Synthetic demonstration tools</summary><div class="live-actions"><button id="latest" class="button secondary">Inspect latest tagged example</button><label class="field">Synthetic example<select id="scenario" aria-label="Synthetic example"></select></label><button id="local" class="button secondary">Inspect locally</button><button id="submit" class="button secondary">Publish synthetic example</button></div></details>
+          <p class="small-copy">Publish creates new synthetic resources on the public server. Inspect locally runs the same real validators without publishing. First validation can take several minutes.</p>
+        </section>
+        <p id="notice" role="status" aria-live="polite"></p>
+        <section id="document-banner" class="panel document-banner" aria-label="Selected document context" hidden></section>
+        <section id="progress" class="panel live-progress" hidden aria-label="Validator console">
+          <div class="validator-summary"><span class="eyebrow">INSPECTION MONITOR</span><h2 id="stage"></h2><p id="run-id" class="mono"></p><p id="run-validator"></p><p id="elapsed"></p><label for="completion">Estimated completion <strong id="percent"></strong></label><progress id="completion" max="100" value="0"></progress><p id="estimate-note"></p><a id="live-output-download" class="button secondary" hidden>Download validator output</a></div>
+          <div class="validator-console"><div class="console-toolbar"><label>Messages<select id="message-level"><option value="all">All output</option><option value="warning">Warnings and errors</option><option value="error">Errors only</option></select></label><label><input id="auto-scroll" type="checkbox" checked> Follow output</label></div><p id="level-note" class="small-copy"></p><pre id="validator-output" tabindex="0" aria-label="Validator message output"></pre><p id="log-status" class="small-copy" role="status"></p></div>
+        </section>
+        <section id="report" hidden></section>
+        <section class="live-history"><div class="section-title"><h2>Run history</h2><button id="refresh" class="button secondary">Refresh</button></div><div id="history" class="panel"></div></section>
+        <footer class="page-footer"><span>Deterministic inspection / captured evidence</span><a href="/docs/design/implementation-status.md">Implementation notes</a></footer>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="/live/app.js"></script>
+</body>
+</html>
